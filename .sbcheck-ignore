@@ -1,0 +1,2 @@
+# Reviewed false positives of sb check (owner review 2026-11-28)
+2ab15001c07d7cde Kotlin property access, not an email address
