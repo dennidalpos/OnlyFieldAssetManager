@@ -42,9 +42,9 @@ Components with a copyleft or weak-copyleft license that need an owner decision 
 | `com.google.mlkit:barcode-scanning` | 17.3.0 | ML Kit Terms of Service | direct | https://central.sonatype.com/artifact/com.google.mlkit/barcode-scanning/17.3.0 |
 | `com.google.zxing:core` | 3.5.4 | The Apache Software License, Version 2.0 | direct | https://central.sonatype.com/artifact/com.google.zxing/core/3.5.4 |
 | `junit:junit` | 4.13.2 | Eclipse Public License 1.0 | direct | https://central.sonatype.com/artifact/junit/junit/4.13.2 |
-| `net.zetetic:sqlcipher-android` | 4.19.1 | url: https://www.zetetic.net/sqlcipher/license/ | direct | https://central.sonatype.com/artifact/net.zetetic/sqlcipher-android/4.19.1 |
+| `net.zetetic:sqlcipher-android` | 4.22.0 | url: https://www.zetetic.net/sqlcipher/license/ | direct | https://central.sonatype.com/artifact/net.zetetic/sqlcipher-android/4.22.0 |
 | `org.apache.pdfbox:pdfbox` | 3.0.8 | Apache-2.0 | direct | https://central.sonatype.com/artifact/org.apache.pdfbox/pdfbox/3.0.8 |
-| `org.jetbrains.compose.material3:material3` | 1.9.0 | The Apache Software License, Version 2.0 | direct | https://central.sonatype.com/artifact/org.jetbrains.compose.material3/material3/1.9.0 |
+| `org.jetbrains.compose.material3:material3` | 1.13.0 | The Apache Software License, Version 2.0 | direct | https://central.sonatype.com/artifact/org.jetbrains.compose.material3/material3/1.13.0 |
 | `org.jetbrains.compose.ui:ui-test-junit4` | 1.12.1 | The Apache Software License, Version 2.0 | direct | https://central.sonatype.com/artifact/org.jetbrains.compose.ui/ui-test-junit4/1.12.1 |
 | `org.jetbrains.kotlinx:kotlinx-serialization-json` | 1.11.0 | Apache-2.0 | direct | https://central.sonatype.com/artifact/org.jetbrains.kotlinx/kotlinx-serialization-json/1.11.0 |
 | `org.robolectric:robolectric` | 4.17 | The MIT License | direct | https://central.sonatype.com/artifact/org.robolectric/robolectric/4.17 |

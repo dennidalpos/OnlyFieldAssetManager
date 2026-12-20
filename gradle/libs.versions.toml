@@ -1,12 +1,12 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.4.20"
+kotlin = "2.5.0"
 composeMultiplatform = "1.13.0"
 kotlinxSerialization = "1.12.0"
-ksp = "2.3.12"
+ksp = "2.3.15"
 room = "2.8.5"
 robolectric = "4.17"
-sqlcipher = "4.21.0"
+sqlcipher = "4.22.0"
 camerax = "1.7.0"
 mlkitBarcode = "17.3.0"
 zxing = "3.5.4"
@@ -21,7 +21,7 @@ activityCompose = "1.9.3"
 composeBom = "2024.10.01"
 
 [libraries]
-desktop-material3 = { module = "org.jetbrains.compose.material3:material3", version = "1.9.0" }
+desktop-material3 = { module = "org.jetbrains.compose.material3:material3", version = "1.13.0" }
 desktop-ui-test = { module = "org.jetbrains.compose.ui:ui-test-junit4", version.ref = "composeMultiplatform" }
 pdfbox = { group = "org.apache.pdfbox", name = "pdfbox", version.ref = "pdfbox" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
