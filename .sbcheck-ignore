@@ -1,2 +1,6 @@
 # Reviewed false positives of sb check (owner review 2026-11-28)
 2ab15001c07d7cde Kotlin property access, not an email address
+# Reviewed false positives of sb check (owner review 2026-12-20)
+b1fdfc19796b325e Placeholder credential in the PDF tests
+cd9e25f81496ae86 Placeholder credential in the PDF tests
+215dcec18cc2b9e1 Placeholder credential in the PDF tests
